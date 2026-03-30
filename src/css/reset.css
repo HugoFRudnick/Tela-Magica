@@ -1,0 +1,8 @@
+* {
+    margin: 0;
+    /* espaçamento interno */
+    padding: 0;
+    /* espaçamento externo */
+    box-sizing: border-box;
+    /* inclui a borda e o preenchimento no cálculo do tamanho total do elemento */
+}
